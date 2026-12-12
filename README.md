@@ -1,37 +1,148 @@
-### Assalamu-Alaikum, I am [Md. Rakib Trofder](https://www.linkedin.com/in/md-rakib-trofder-15222318b/) ✨
+<h2 align="center">Assalamu-Alaikum, I am <a href="https://mdrakibtrofder.github.io/">Md. Rakib Trofder</a> ✨</h2>
 
-Focused on advancing research in Software Engineering and AI, with a strong background in building scalable microservice architectures and automated DevOps pipelines. Dedicated to bridging the gap between theoretical concepts and practical software development.
-
-* 🌍  I'm based in Saidpur, Nilphamari, Bangladesh
-* 🖥️  See my portfolio at [mdrakibtrofder.github.io](http://mdrakibtrofder.github.io)
-* ✉️  You can contact me at [mdrakibtrofder@gmail.com](mailto:mdrakibtrofder@gmail.com)
-* 🚀  I'm currently working on [Bangladesh Army University of Science and Technology • Saidpur, Nilphamari, Bangladesh](https://www.baust.edu.bd/)
-* 🧠  I'm working at software architecture & AI agents
-
-<a href="https://www.github.com/mdrakibtrofder" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/mdrakibtrofder?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-</br>
-
-### Skills
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a><a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/render-colored.svg" width="36" height="36" alt="Render" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+<p align="center">
+  <b>Lecturer, Dept. of CSE · Bangladesh Army University of Science and Technology (BAUST)</b><br/>
+  Educator · Software Engineer · M.Sc. researcher at RUET
 </p>
 
+<p align="center">
+  <a href="https://mdrakibtrofder.github.io/"><img src="https://img.shields.io/badge/Portfolio-mdrakibtrofder.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mdrakibtrofder/"><img src="https://img.shields.io/badge/LinkedIn-mdrakibtrofder-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mdrakibtrofder@gmail.com"><img src="https://img.shields.io/badge/Email-mdrakibtrofder@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.dev.to/mdrakibtrofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/mdrakibtrofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/rakib-iit" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/@mdrakibtrofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/14701068/md-rakib-trofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/MdRakibTrofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@mdrakibtrofder" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a></p>
+I teach computer science at BAUST and build software. Before joining academia I spent two years as a software engineer working on **microservices, AI agents, CI/CD and geospatial data systems**. Now I bring that industry experience into the classroom while researching **software engineering and AI** for my M.Sc. at RUET.
 
-### Badges
+* 🌍  Based in Saidpur, Nilphamari, Bangladesh
+* 🏫  **Now:** Lecturer, CSE · [BAUST](https://baust.edu.bd/)
+* 💼  **Before:** Associate Software Engineer · [Streams Tech Ltd.](https://streamstech.com/)
+* 🎓  M.Sc. Engg. in CSE · RUET (thesis supervisor: Prof. Dr. Boshir Ahmed)
+* 🔬  Research interests: AI-based software system reconstruction · LLMs for software engineering · AI in education · Geospatial data processing
 
-![Rakib's github stats](https://github-readme-stats.vercel.app/api?username=mdrakibtrofder&show_icons=true&theme=tokyonight)
+### 📊 At a glance
 
-<a href="http://www.github.com/mdrakibtrofder"><img src="https://github-readme-streak-stats.herokuapp.com/?user=mdrakibtrofder&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+| Courses taught | Students mentored | Years in industry | Projects built |
+|:---:|:---:|:---:|:---:|
+| **11** | **13** | **2+** | **28** |
 
+---
 
-<a href="https://github.com/mdrakibtrofder" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdrakibtrofder&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+### 💼 Experience
 
+**Lecturer** — Bangladesh Army University of Science and Technology · *Jan 2026 – Present*
+- Lectures and lab sessions for undergraduate CSE and non-departmental courses
+- Mentoring students in research projects and academic development
 
+**Associate Software Engineer** — Streams Tech Ltd., Dhaka · *Jan 2024 – Jan 2026*
+- Microservice-based monitoring & evaluation web system with Angular, ASP.NET and Python
+- End-to-end AI agent solutions built on the Gemini API
+- Restructured on-prem server infrastructure and built a fully automated CI/CD pipeline
+- Data infrastructure for geospatial data; processed large-scale satellite datasets for agro decision-making
 
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+<details>
+<summary><b>Internships & research</b></summary>
+
+- **Research Intern** — SEMERU Lab, William & Mary · *Aug 2023 – Dec 2023* — reconstructed software structures into datasets; evaluated reconstruction tools and LLM limitations in software reconstruction
+- **Trainee Software Engineer** — Cefalo Bangladesh Ltd. · *Jan 2023 – Jun 2023* — built an in-house social media platform from prototype to deployment
+- **Intern Software Engineer** — Innova Tech Bangladesh · *Jul 2021 – Dec 2021* — Vue.js front end with REST API integration and HTTP Basic auth
+
+</details>
+
+---
+
+### 👨‍🏫 Teaching & mentorship
+
+**Courses with interactive sites**
+
+| Code | Course | Site |
+|---|---|---|
+| CSE 2205 | Database Management Systems | [Open](https://mdrakibtrofder.github.io/database-management-systems) |
+| CSE 2206 | Database Management Systems Sessional | [Open](https://mdrakibtrofder.github.io/database-management-systems-sessional) |
+| CSE 3100 | Software Development Project II | [Open](https://mdrakibtrofder.github.io/software-development-project-II) |
+| CSE 3102 | Software Engineering Sessional | [Open](https://mdrakibtrofder.github.io/software-engineering-sessional) |
+| — | Introduction to Computer Programming | [Open](https://mdrakibtrofder.github.io/introduction-to-computer-programming) |
+
+**Supervision & mentoring**
+- 🎯 Final-year project co-supervisor, CSE 16th & 17th batch (BAUST) — RAG-based university information desk, class routine management system, anonymized community-visible LLM chat, AI for education, RL-based educational content improvement
+- 🛰️ Industry mentor for BUET CSE students — satellite imagery analysis for deforestation, river-bank erosion & delta land-cover tracking
+- 🤖 Internship supervisor for IIT, DU students — meeting summarizer, call-center AI agents, CCTV attendance & anomaly detection, election analytics dashboard
+
+**Workshops**
+- **DevOps Workflow Implementation** — East West University, CSE (Oct 2025) · Docker, GitHub Actions
+- **Project Deployments from Scratch** — CUET, ETE (May 2025) · Cloud infrastructure, CI/CD
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Software System Reconstruction Tool](https://github.com/mdrakibtrofder/SPL3) | Translates Java structures to JSON and evaluates LLM-based system regeneration and architectural comparison | Python · NestJS · React |
+| [Prompt Craft Projects](https://mdrakibtrofder.github.io/prompt-craft-projects/) | AI-assisted prototyping showcase used to teach Intellectual Property concepts | React · TypeScript |
+| [Introduction to Computer Programming](https://mdrakibtrofder.github.io/introduction-to-computer-programming) | Educational suite visualizing lexical and syntax analysis | Web |
+| [Khilkhet Pathagar](https://khilkhetpathagar.github.io/) | Portfolio site for a public library | HTML · CSS · JS |
+| Vaccine Management System | Inventory, appointments and coverage monitoring (hackathon) | React · Node.js · AWS |
+| EcoTrack | Gamified personal carbon ledger (idea) | Next.js · Firebase · Tailwind |
+
+👉 All 28 projects on the [portfolio](https://mdrakibtrofder.github.io/).
+
+---
+
+### 🛠️ Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,bash,react,nodejs,nestjs,fastapi&perline=8" alt="Languages and frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postgres,redis,docker,jenkins,aws&perline=8" alt="Tools and platforms"/>
+</p>
+
+Also: Google Gen AI · MCP Server
+
+<details>
+<summary><b>Certifications</b></summary>
+
+- **AI & ML:** AI For Everyone (DeepLearning.AI) · Generative AI with LLMs (Coursera) · Intro to AI Agents and Agentic AI (365 Data Science) · Machine Learning for All (Coursera)
+- **Web:** MERN Stack with Blog Project (Udemy) · Learn React (Interactive Cares)
+- **DevOps:** Google IT Support (Coursera) · Fully Automated MLOps (365 Data Science) · AWS IAM (Udemy) · Amazon ECS (KodeKloud)
+- **Anthropic (2026):** Claude Code in Action · Claude Code 101 · Claude Platform 101 · Claude 101 · Introduction to Claude Cowork
+
+</details>
+
+---
+
+### 🎓 Education
+
+- **M.Sc. Engg., CSE** — Rajshahi University of Engineering & Technology · *Apr 2026 – Present*
+- **B.Sc. in Software Engineering** — IIT, University of Dhaka · *2019 – 2023* · CGPA 3.78/4.00 · 🏆 1st Runner-up, BUET CSE Fest Hackathon 2023
+- **HSC** — Notre Dame College, Dhaka · GPA 5.00 · Finalist, Bangladesh Chemistry Olympiad 2017
+- **Programs:** Backend Engineering with Python & AWS (Poridhi IO) · Aspire Leadership Program (Aspire Institute)
+
+---
+
+### ✍️ Writing & content
+
+[Programming with Trofder (blog)](https://programmingwithtrofder.blogspot.com/) ·
+[YouTube – Programming with Trofder](https://www.youtube.com/@programmingwithtrofder) ·
+[Medium](https://rakib3004.medium.com/) ·
+[Trofder Blog](https://mdrakibtrofder.blogspot.com/) ·
+[Trofder Thoughts](https://trofderthoughts.blogspot.com/) ·
+[Daily Motivation](https://dailymotivationalinsights.blogspot.com/) ·
+[Travel vlogs](https://www.youtube.com/@mdrakibtrofder)
+
+---
+
+### 📈 GitHub stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=mdrakibtrofder&show_icons=true&hide_border=true" alt="Rakib's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdrakibtrofder&layout=compact&hide_border=true" alt="Top languages" height="165"/>
+</p>
+
+---
+
+<p align="center">
+  Students with course questions, research collaborators, and teams looking for software or DevOps help are all welcome to reach out.<br/>
+  📫 <a href="mailto:mdrakibtrofder@gmail.com">mdrakibtrofder@gmail.com</a> · 🌐 <a href="https://mdrakibtrofder.github.io/">mdrakibtrofder.github.io</a>
+</p>
